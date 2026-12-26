@@ -1,4 +1,4 @@
-# LiberNT ARM64 Feasibility Audit — Source-Level Findings
+# rePHONENT ARM64 Feasibility Audit — LiberNT Source-Level Findings
 
 **Status:** Preliminary source-level audit; not a hardware validation
 **Audited upstream:** `LiberNT/LiberNT`
