@@ -5,6 +5,7 @@
 ## 1. Product identity
 
 - Operating system: **rePHONENT**
+- Android-hosted VM environment: **reVPHONENT**
 - Application marketplace: **Store**
 - Native application package extension: **`.rppnt`**
 - Development toolkit: **rePHONENT SDK**
@@ -14,6 +15,8 @@
 The GitHub repository is **`yogiags56/rePHONENT`**.
 
 The primary software experience reference is Windows Phone 8.1 Update 2 (GDR2), with Nokia Lumia Denim as the Lumia device-generation reference. This design inspiration does not establish Windows Phone application compatibility.
+
+reVPHONENT is the planned Android-side virtualization environment. It hosts rePHONENT as a guest OS and is separate from the guest's own kernel, HAL, services, and shell. See [RE-VPHONENT-VM.md](RE-VPHONENT-VM.md).
 
 ## 2. Store
 
