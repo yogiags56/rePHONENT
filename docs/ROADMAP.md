@@ -1,14 +1,14 @@
-# LiberPhoneNT Development Roadmap
+# rePHONENT Development Roadmap
 
 **Status:** Initial planning baseline  
-**Project name:** Provisional  
+**Product name:** rePHONENT  
 **Upstream:** [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT)
 
 This roadmap is staged around technical risk. The project must prove that the upstream foundation can be adapted to a phone-class device before investing heavily in the shell or application ecosystem.
 
 ## Phase 0 — Repository and project baseline
 
-- [x] Establish the LPNT repository.
+- [x] Establish the rePHONENT repository.
 - [x] Add project overview and initial roadmap.
 - [x] Record the upstream repository and separate product-layer direction.
 - [ ] Establish contribution, issue, and decision-record conventions.
@@ -121,3 +121,19 @@ Every milestone should have:
 - known limitations and evidence links.
 
 Progress percentages must be calculated from completed, weighted tasks—not estimated from elapsed time or documentation volume.
+
+
+## Phase 8 — rePHONENT application ecosystem
+
+**Milestone group: RPE-001 onward**
+
+- [ ] Specify the `.rppnt` package container, manifest schema, versioning, signing, and integrity validation.
+- [ ] Define rePHONENT SDK API and ABI boundaries, native application lifecycle, UI toolkit, and sample app structure.
+- [ ] Specify Store catalogue, installation, update, rollback, and uninstall flows.
+- [ ] Define rePIF input abstractions for multitouch, USB/Bluetooth HID, game controllers, keyboard, and mouse.
+- [ ] Define rePTC virtual controller layouts, per-game profiles, accessibility, and integration with rePIF.
+- [ ] Research permitted third-party service integrations and API/licensing requirements.
+- [ ] Evaluate Steam Link-style game streaming separately from local PC-game execution.
+- [ ] Create a minimal sample `.rppnt` package and validation tooling only after the runtime and package trust model are specified.
+
+**Exit criteria:** reviewed package, SDK, input, and Store specifications with a reproducible sample package workflow. This phase does not claim native Steam compatibility or any third-party service endorsement.
