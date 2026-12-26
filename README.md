@@ -1,6 +1,6 @@
 # rePHONENT
 
-![rePHONENT logo](assets/rephonent-logo.svg)
+![rePHONENT logo](https://raw.githubusercontent.com/yogiags56/rePHONENT/main/assets/rephonent-logo.svg?v=847afbd188404af8b4ac2e10f2470f174c3e13a4)
 
 > **rePHONENT** is an experimental mobile operating-system project built on top of [LiberNT](https://github.com/LiberNT/LiberNT), with a smartphone-oriented system architecture and a user experience inspired by the Metro design language and Windows Phone 8.1.
 
