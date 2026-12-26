@@ -32,4 +32,4 @@ Do not use LiberPhoneNT as the current product name. **LiberNT** remains the nam
 
 ## Repository naming
 
-The GitHub repository currently uses `yogiags56/LPNT`. This is not the product name. A repository rename to `yogiags56/rePHONENT` is a separate GitHub settings operation and has not yet been performed.
+The GitHub repository has been renamed to `yogiags56/rePHONENT`. Use the new repository URL in badges, documentation, clones, and external integrations.
