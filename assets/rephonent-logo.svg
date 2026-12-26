@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">rePHONENT</title>
+  <desc id="desc">rePHONENT wordmark with a blue Metro-inspired square symbol.</desc>
+  <rect width="1200" height="320" rx="28" fill="#101820"/>
+  <g transform="translate(68 64)">
+    <rect width="192" height="192" rx="12" fill="#087DBB"/>
+    <path d="M52 48h88v22H76v28h58v22H76v28h64v22H52z" fill="#fff"/>
+  </g>
+  <text x="310" y="205" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="112" font-weight="600" letter-spacing="2">rePHONENT</text>
+</svg>
