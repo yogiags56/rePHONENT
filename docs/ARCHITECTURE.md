@@ -8,7 +8,7 @@ rePHONENT is a mobile product layer built on an independently maintained upstrea
 
 - **Upstream layer — LiberNT:** kernel, HAL, boot infrastructure, drivers, system libraries, and existing operating-system components.
 - **Mobile platform layer — rePHONENT:** mobile-oriented services, hardware integration, lifecycle, permissions, package management, and device configuration.
-- **Experience layer — Metro Live Shell:** Lock Screen, Start Screen, Live Tiles, app navigation, notifications, and system UI.
+- **Experience layer — Lumia-inspired shell:** Lock Screen, Start Screen, Live Tiles, app navigation, notifications, and system UI.
 - **Application layer:** native mobile applications and, later, DMAF-based adapted applications.
 
 The mobile layer must not silently assume that an upstream desktop capability is already suitable for a phone.
@@ -20,7 +20,7 @@ The mobile layer must not silently assume that an upstream desktop capability is
 |                 Applications                         |
 |       Native Apps             DMAF Apps               |
 +------------------------------------------------------+
-|              Metro Live Shell                        |
+|              Lumia-inspired Shell                    |
 | Lock Screen | Start | Live Tiles | All Apps | UI      |
 +------------------------------------------------------+
 |               Mobile Platform Services               |
@@ -67,16 +67,19 @@ The platform service design must eventually cover:
 
 These are requirements for investigation and design, not implemented features.
 
-## 5. Metro Live experience principles
+## 5. Shell experience principles
 
-The visual direction is inspired by Windows Phone 8.1 and Metro Live, while implementation and branding remain independent.
+The shell's primary experience reference is **Windows Phone 8.1 Update 2 (GDR2)**, with **Nokia Lumia Denim** providing the device-generation context. This is a design reference only; rePHONENT will use an independent native implementation.
 
-- Typography and content hierarchy should remain clear at phone sizes.
-- Live Tiles should expose useful at-a-glance information without overwhelming the Start Screen.
-- Navigation must be touch-first and predictable.
-- Motion should communicate state, not obstruct interaction.
-- Dark, Light, and Adaptive Wallpaper themes should share accessible contrast rules.
+- The Start Screen and Live Tiles should form the central, glanceable home experience.
+- Typography, spacing, and content hierarchy should retain the clarity of the Lumia-era interface.
+- Lock Screen, app list, Settings, and notification surfaces should feel like one coherent system.
+- Navigation should be touch-first, predictable, and gesture-aware.
+- Motion should communicate state and spatial relationships without delaying interaction.
+- Themes and accent customization should preserve readable contrast and accessibility.
 - Layouts must adapt to different resolutions and aspect ratios without stretching content.
+
+Detailed visual and interaction guidance is maintained in [DESIGN-LANGUAGE.md](DESIGN-LANGUAGE.md).
 
 ## 6. DMAF boundary
 
@@ -97,7 +100,6 @@ The following decisions remain intentionally unresolved:
 - release and update mechanism.
 
 Decisions should be recorded only after source and hardware feasibility evidence is available.
-
 
 ## 8. Application ecosystem boundary
 
