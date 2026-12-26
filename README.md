@@ -2,9 +2,9 @@
 
 ![rePHONENT logo](https://raw.githubusercontent.com/yogiags56/rePHONENT/main/assets/rephonent-logo.svg?v=847afbd188404af8b4ac2e10f2470f174c3e13a4)
 
-> **rePHONENT** is an experimental mobile operating-system project built on top of [LiberNT](https://github.com/LiberNT/LiberNT), with a smartphone-oriented system architecture and a user experience inspired by the Metro design language and Windows Phone 8.1.
+> **rePHONENT** is an experimental mobile operating-system project built on [LiberNT](https://github.com/LiberNT/LiberNT), with a smartphone-oriented system architecture and an experience inspired specifically by **Windows Phone 8.1 Update 2 (GDR2)** and the **Nokia Lumia Denim** generation.
 
-The goal is to investigate and build a genuinely mobile operating system—not merely scale a desktop interface down to a phone display.
+The goal is to investigate and build a genuinely mobile operating system—not merely scale a desktop interface down to a phone display. Windows Phone is a design and experience reference, not a compatibility target or an implementation dependency.
 
 ## Project identity
 
@@ -13,8 +13,9 @@ The goal is to investigate and build a genuinely mobile operating system—not m
 | Product name | rePHONENT |
 | Upstream foundation | [LiberNT](https://github.com/LiberNT/LiberNT) |
 | Initial architecture target | ARM64 (subject to board and driver audit) |
-| Design language | Metro Live |
-| Shell inspiration | Windows Phone 8.1 / Lumia |
+| Primary experience reference | Windows Phone 8.1 Update 2 (GDR2) |
+| Device-era / visual reference | Nokia Lumia Denim |
+| Shell direction | Lumia-era Start Screen and Live Tiles |
 | Application marketplace | Store |
 | Application package | `.rppnt` |
 | Development toolkit | rePHONENT SDK |
@@ -30,6 +31,12 @@ The goal is to investigate and build a genuinely mobile operating system—not m
 4. **Evidence-based compatibility:** distinguish upstream capabilities, audited capabilities, implemented features, and hardware-tested features.
 5. **Open development:** document design decisions, interfaces, limitations, and test results.
 6. **Independent ecosystem:** define the rePHONENT application package, SDK, Store, and input APIs as a coherent platform, subject to implementation and licensing review.
+
+## Design direction
+
+The intended experience takes **Windows Phone 8.1 Update 2 (GDR2)** as its primary software reference, with **Nokia Lumia Denim** as the device-generation and Lumia experience reference. The design language should preserve the distinctive Lumia-era character: typography-led layouts, the Start Screen, Live Tiles, concise system surfaces, and purposeful motion.
+
+This is an inspiration baseline, not a promise to reproduce Microsoft's software or support Windows Phone applications. The visual and interaction principles are documented in [Design Language](docs/DESIGN-LANGUAGE.md).
 
 ## Ecosystem
 
@@ -51,6 +58,7 @@ The first engineering priority remains an ARM64 source and platform audit of Lib
 See:
 - [Roadmap](docs/ROADMAP.md)
 - [Architecture overview](docs/ARCHITECTURE.md)
+- [Design Language](docs/DESIGN-LANGUAGE.md)
 - [Ecosystem specification](docs/ECOSYSTEM.md)
 - [LiberNT ARM64 feasibility audit](docs/LIBERNT-ARM64-AUDIT.md)
 
