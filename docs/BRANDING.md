@@ -4,9 +4,19 @@
 
 ## Product name
 
-Use **rePHONENT** as the product name, preserving this exact capitalization in headings, prose, diagrams, and UI references.
+Use **rePHONENT** as the mobile operating-system product name, preserving this exact capitalization in headings, prose, diagrams, and UI references.
 
 Do not use LiberPhoneNT as the current product name. **LiberNT** remains the name of the upstream operating-system foundation and must not be renamed.
+
+## Companion virtualization environment
+
+Use **reVPHONENT** as the name of the Android-hosted virtual machine environment used to run and test rePHONENT as a guest operating system.
+
+- **rePHONENT** is the guest operating system.
+- **reVPHONENT** is the Android host-side VM environment.
+- Android remains the host OS; reVPHONENT must not be described as replacing or modifying Android's core system.
+- Describe reVPHONENT as planned until an implementation and reproducible tests exist.
+- Do not call it PocketNT or rePOCKETNT.
 
 ## Design references
 
@@ -26,6 +36,7 @@ See [DESIGN-LANGUAGE.md](DESIGN-LANGUAGE.md) for the design principles.
 | Name | Meaning / role |
 | --- | --- |
 | rePHONENT | Mobile operating system product |
+| reVPHONENT | Android-hosted VM environment for rePHONENT |
 | Store | First-party application marketplace |
 | `.rppnt` | Native application package extension |
 | rePHONENT SDK | Developer toolkit |
@@ -35,7 +46,8 @@ See [DESIGN-LANGUAGE.md](DESIGN-LANGUAGE.md) for the design principles.
 
 ## Writing conventions
 
-- Use **rePHONENT** for the OS and product.
+- Use **rePHONENT** for the guest OS and product.
+- Use **reVPHONENT** for the Android-hosted virtualization environment.
 - Use **LiberNT** only when referring to the upstream project or its components.
 - Use **Store** as the marketplace's product name, not "rePHONENT Store", unless disambiguation is needed.
 - Write the package extension exactly as `.rppnt` in lowercase.
