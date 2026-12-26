@@ -1,13 +1,13 @@
-# LiberPhoneNT Architecture Overview
+# rePHONENT Architecture Overview
 
 **Status:** Concept baseline; interfaces are not yet implemented.
 
 ## 1. Architectural boundary
 
-LiberPhoneNT is a mobile product layer built on an independently maintained upstream foundation:
+rePHONENT is a mobile product layer built on an independently maintained upstream foundation:
 
 - **Upstream layer — LiberNT:** kernel, HAL, boot infrastructure, drivers, system libraries, and existing operating-system components.
-- **Mobile platform layer — LPNT:** mobile-oriented services, hardware integration, lifecycle, permissions, package management, and device configuration.
+- **Mobile platform layer — rePHONENT:** mobile-oriented services, hardware integration, lifecycle, permissions, package management, and device configuration.
 - **Experience layer — Metro Live Shell:** Lock Screen, Start Screen, Live Tiles, app navigation, notifications, and system UI.
 - **Application layer:** native mobile applications and, later, DMAF-based adapted applications.
 
@@ -97,3 +97,16 @@ The following decisions remain intentionally unresolved:
 - release and update mechanism.
 
 Decisions should be recorded only after source and hardware feasibility evidence is available.
+
+
+## 8. Application ecosystem boundary
+
+The planned application ecosystem is specified separately in [ECOSYSTEM.md](ECOSYSTEM.md). Its principal components are:
+
+- **Store:** marketplace and package-distribution client.
+- **`.rppnt`:** native application package container.
+- **rePHONENT SDK:** application APIs, templates, build tools, and package tooling.
+- **rePIF:** common input abstraction for touch, game controllers, keyboard, mouse, and supported HID devices.
+- **rePTC:** configurable virtual touch-controller layer built on rePIF.
+
+These names describe planned components. They do not imply that the package manager, runtime, SDK, marketplace, or controller services are implemented.
