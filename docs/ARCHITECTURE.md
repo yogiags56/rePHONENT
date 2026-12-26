@@ -93,7 +93,7 @@ The host/guest boundary is explicit:
 
 VM testing can validate guest boot, system services, virtual storage, virtual display, input paths, application lifecycle, and repeatable regression scenarios. It cannot prove that rePHONENT has native drivers for a future phone. Physical-device integration remains a separate stage.
 
-See [RE-VPHONENT-VM.md](RE-VPHONENT-VM.md) for the VM environment specification.
+See [RE-VPHONENT-VM.md](RE-VPHONENT-VM.md) for the VM environment specification. The shared platform contracts and edition-specific hardware boundaries are tracked in [FEATURE-COMPATIBILITY-MATRIX.md](FEATURE-COMPATIBILITY-MATRIX.md).
 
 ## 7. DMAF boundary
 
@@ -101,7 +101,15 @@ DMAF is a future adaptation framework, not a compatibility promise. Its purpose 
 
 The framework must define which application APIs it can adapt, which behaviors require application changes, and which desktop behaviors cannot be represented safely or usefully on mobile.
 
-## 8. Open decisions
+## 8. Dual-edition compatibility boundary
+
+rePHONENT targets two separately qualified Release 1.0 editions: VM Edition and Physical Device Edition. Shared application APIs, package semantics, shell behavior, security principles, and capability discovery should remain consistent where practical. Boot, display, input, storage, connectivity, power, recovery, and peripheral implementations may differ according to virtual or native hardware.
+
+A feature is not considered supported merely because an API or device abstraction is specified. Engineering records must distinguish specified, implemented, VM tested, and physical tested states. The VM Edition cannot certify native hardware support, and physical-device tests do not certify reVPHONENT host compatibility.
+
+See [FEATURE-COMPATIBILITY-MATRIX.md](FEATURE-COMPATIBILITY-MATRIX.md) for the full feature boundary and release evidence policy.
+
+## 9. Open decisions
 
 The following decisions remain intentionally unresolved:
 - first physical target device;
@@ -117,7 +125,7 @@ The following decisions remain intentionally unresolved:
 
 Decisions should be recorded only after source and hardware feasibility evidence is available.
 
-## 9. Application ecosystem boundary
+## 10. Application ecosystem boundary
 
 The planned application ecosystem is specified separately in [ECOSYSTEM.md](ECOSYSTEM.md). Its principal components are:
 
