@@ -24,7 +24,7 @@ Input evidence is weak for touch: an upstream DirectInput test explicitly skips 
 - Revision: https://github.com/LiberNT/LiberNT/commit/20ac4b4b9b4bc9253088959a6cd1fe5a9956bec9
 - Upstream README at pinned revision: https://github.com/LiberNT/LiberNT/blob/20ac4b4b9b4bc9253088959a6cd1fe5a9956bec9/README.md
 
-The README states that kernel, HAL, and FreeLoader target amd64, arm64, and riscv64; that UEFI boot and GOP framebuffer early display are supported; and that the project includes PCIe/PCI, USB xHCI, SD/eMMC, and board support including Raspberry Pi and RP1. These are upstream declarations, not independent LPNT test results.
+The README states that kernel, HAL, and FreeLoader target amd64, arm64, and riscv64; that UEFI boot and GOP framebuffer early display are supported; and that the project includes PCIe/PCI, USB xHCI, SD/eMMC, and board support including Raspberry Pi and RP1. These are upstream declarations, not independent rePHONENT test results.
 
 ## 3. Source-level findings
 
@@ -64,14 +64,14 @@ Interpretation: there is meaningful ARM64 HAL engineering, but the explicit stub
 
 ## 4. Capability matrix
 
-| Capability | Evidence at pinned revision | LPNT assessment |
+| Capability | Evidence at pinned revision | rePHONENT assessment |
 | --- | --- | --- |
-| ARM64 build target | Explicit upstream README declaration | Upstream-declared; build not run by LPNT |
+| ARM64 build target | Explicit upstream README declaration | Upstream-declared; build not run by rePHONENT |
 | ARM64 bootloader | ARM64 loader source and ACPI/PSCI handoff code | Source confirmed; board boot untested |
 | ARM64 HAL | GIC, DMA, PCI routing, PSCI code; file explicitly calls itself a minimal stub and has unimplemented returns | Partial/in-progress; major risk |
 | Secondary CPU startup | PSCI CPU_ON and fallback logic in ARM64 startup source | Source confirmed; hardware behavior untested |
 | UEFI / GOP | Upstream README declaration and GOP framebuffer paths | Early display path; not a mobile graphics stack |
-| Raspberry Pi 5 display | RPi5 WDDM display-only miniport using GOP handoff and HVS | Board-specific source exists; not tested by LPNT |
+| Raspberry Pi 5 display | RPi5 WDDM display-only miniport using GOP handoff and HVS | Board-specific source exists; not tested by rePHONENT |
 | Touchscreen | DirectInput test skips HID touchscreen as unsupported | Unverified; high-risk gap |
 | USB / SD / eMMC | Upstream README feature declarations | Target-specific validation required |
 | Cellular / SIM / telephony / SMS | No phone-specific evidence established | Unknown / major gap |
@@ -88,7 +88,7 @@ Do not select a smartphone yet. Based on the evidence inspected, use a staged ta
 2. **Virtual ARM64 environment** — useful for repeatable bootloader/kernel experiments, but it cannot validate real peripherals or mobile power.
 3. **Smartphone candidate** — defer selection until boot firmware, device tree/ACPI, display, touch, storage, UART, power, and driver licensing are mapped for one exact model and revision.
 
-This is a recommendation for investigation, not a claim that Raspberry Pi 5 is already fully supported or selected as the official LPNT target.
+This is a recommendation for investigation, not a claim that Raspberry Pi 5 is already fully supported or selected as the official rePHONENT target.
 
 ## 6. Risks and constraints
 
@@ -113,7 +113,7 @@ This is a recommendation for investigation, not a claim that Raspberry Pi 5 is a
 
 ## 8. Audit limitations
 
-This is a source-level review, not a build, boot, performance, or hardware validation. No upstream code was copied into LPNT. No phone hardware was tested. No smartphone compatibility claim is made. Upstream source statements and source presence are kept separate from tested capabilities.
+This is a source-level review, not a build, boot, performance, or hardware validation. No upstream code was copied into the rePHONENT repository. No phone hardware was tested. No smartphone compatibility claim is made. Upstream source statements and source presence are kept separate from tested capabilities.
 
 ## 9. Source references
 
