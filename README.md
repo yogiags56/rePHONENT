@@ -34,7 +34,7 @@ The editions share the rePHONENT product direction and core platform where pract
 
 An edition may be designated **1.0** only after it independently meets its release criteria. If one edition is ready first, it may ship while the other remains in development. The project will identify the edition and its tested configurations in every release announcement and artifact.
 
-See the [Development Roadmap](docs/ROADMAP.md) for the separate VM Edition and Physical Device Edition qualification tracks. The [Feature & Compatibility Matrix](docs/FEATURE-COMPATIBILITY-MATRIX.md) defines shared platform contracts, edition-specific hardware boundaries, application capability declarations, and the evidence required for support claims.
+See the [Development Roadmap](docs/ROADMAP.md) for the separate VM Edition and Physical Device Edition qualification tracks. The [Feature & Compatibility Matrix](docs/FEATURE-COMPATIBILITY-MATRIX.md) defines shared platform contracts and edition-specific hardware boundaries. The [Capability Registry Specification](docs/CAPABILITY-REGISTRY.md) defines how the running system and applications discover verified capabilities.
 
 ## Project principles
 
@@ -81,6 +81,7 @@ The first engineering priority remains an ARM64 source and platform audit of Lib
 See:
 - [Roadmap](docs/ROADMAP.md)
 - [Feature & Compatibility Matrix](docs/FEATURE-COMPATIBILITY-MATRIX.md)
+- [Capability Registry Specification](docs/CAPABILITY-REGISTRY.md)
 - [Architecture overview](docs/ARCHITECTURE.md)
 - [Design Language](docs/DESIGN-LANGUAGE.md)
 - [reVPHONENT VM Environment](docs/RE-VPHONENT-VM.md)
