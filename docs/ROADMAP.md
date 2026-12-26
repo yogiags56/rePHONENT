@@ -39,8 +39,20 @@ The development strategy is **VM-first**. rePHONENT is developed and validated a
 
 **Milestone ID: RVM-001**
 
-- [ ] Survey Android-compatible ARM64 virtualization and emulation backends; verify host kernel, hypervisor, privilege, and device constraints.
-- [ ] Select a backend based on reproducible feasibility tests, not assumed KVM availability.
+### RVM-001A — Android host feasibility and backend selection
+
+- [x] Survey Android AVF, QEMU TCG, and hardware-accelerated KVM/Gunyah/GenieZone paths at documentation/source level.
+- [x] Record the AVF third-party application permission boundary and distinguish Microdroid payload execution from general-purpose custom-OS boot.
+- [x] Establish QEMU TCG as the provisional no-root baseline for the first proof of concept.
+- [ ] Test the backend on a named Android device and record its OS build, SoC, RAM, and ABI.
+- [ ] Verify the actual availability and app-level accessibility of virtualization device nodes and AVF capabilities.
+- [ ] Measure guest boot, CPU, memory, thermal, and battery behavior on the host.
+
+See [Android Host Feasibility](ANDROID-HOST-FEASIBILITY.md) for the source-level assessment and test criteria. The backend choice is provisional until a real-device test passes.
+
+### RVM-001B — VM engine and virtual machine profile
+
+- [ ] Select and pin the QEMU Android integration/build approach after the RVM-001A device test.
 - [ ] Define the guest machine profile, firmware/UEFI strategy, virtual CPU, memory, storage, display, and input devices.
 - [ ] Build a minimal Android host application and VM lifecycle controller.
 - [ ] Establish safe guest storage, resource limits, process lifecycle, and crash isolation.
