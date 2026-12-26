@@ -55,6 +55,31 @@ A current third-party example, DroidVM, documents Android 13+, root access, supp
 Reference:
 - [DroidVM — Android VM manager and backend requirements](https://github.com/Droid-VM/DroidVM)
 
+## 2.4 Initial reference host — iQOO Z9 5G
+
+The first planned Android host test device is:
+
+| Attribute | Reference value | Evidence / status |
+| --- | --- | --- |
+| Device | iQOO Z9 5G | User-designated test device |
+| SoC | Qualcomm Snapdragon 7 Gen 3 | Confirmed by iQOO and Qualcomm product specifications |
+| CPU architecture | 64-bit ARM | Qualcomm platform specification |
+| CPU configuration | 1 × 2.63 GHz + 3 × 2.4 GHz + 4 × 1.8 GHz | iQOO specification |
+| GPU | Qualcomm Adreno | Qualcomm lists Adreno; Adreno 720 is commonly identified for this platform, but confirm on-device |
+| Physical RAM | 8 GB | User-reported device configuration |
+| Host OS | Android 16 | User-reported installed version; record exact build fingerprint during testing |
+| Display | 6.78-inch AMOLED, 2800 × 1260, up to 144 Hz | iQOO specification |
+| Storage | Not yet recorded | Query actual device |
+| Kernel / build fingerprint | Not yet recorded | Query actual device |
+
+Official device references:
+- [iQOO Indonesia — Z9 5G specifications](https://www.iqoo.com/id/products/param/z9-5g)
+- [Qualcomm — Snapdragon 7 Gen 3 specifications](https://www.qualcomm.com/smartphones/products/7-series/snapdragon-7-gen-3-mobile-platform)
+
+The official iQOO product page lists the original software as Funtouch OS 14 / Android 14. The Android 16 version in this project record is the user's report of the device's current installed software, not the original launch configuration.
+
+**Important:** neither the SoC name nor the presence of a 64-bit ARM CPU proves that the retail firmware exposes KVM, Gunyah, AVF, or another usable hypervisor interface to an ordinary app. No public device-specific evidence has yet confirmed such access on this exact iQOO Z9 5G firmware. The first test must inspect the live device.
+
 ## 3. Backend decision
 
 ### Initial direction: QEMU TCG first
