@@ -15,7 +15,7 @@ The goal is to investigate and build a genuinely mobile operating system—not m
 | Initial architecture target | ARM64 (subject to board and driver audit) |
 | Primary experience reference | Windows Phone 8.1 Update 2 (GDR2) |
 | Device-era / visual reference | Nokia Lumia Denim |
-| Shell direction | Lumia-era Start Screen and Live Tiles |
+| Android-hosted VM environment | reVPHONENT |
 | Application marketplace | Store |
 | Application package | `.rppnt` |
 | Development toolkit | rePHONENT SDK |
@@ -31,12 +31,21 @@ The goal is to investigate and build a genuinely mobile operating system—not m
 4. **Evidence-based compatibility:** distinguish upstream capabilities, audited capabilities, implemented features, and hardware-tested features.
 5. **Open development:** document design decisions, interfaces, limitations, and test results.
 6. **Independent ecosystem:** define the rePHONENT application package, SDK, Store, and input APIs as a coherent platform, subject to implementation and licensing review.
+7. **VM-first validation:** develop and validate the guest OS in reVPHONENT on Android before moving to physical target-device integration.
 
 ## Design direction
 
 The intended experience takes **Windows Phone 8.1 Update 2 (GDR2)** as its primary software reference, with **Nokia Lumia Denim** as the device-generation and Lumia experience reference. The design language should preserve the distinctive Lumia-era character: typography-led layouts, the Start Screen, Live Tiles, concise system surfaces, and purposeful motion.
 
 This is an inspiration baseline, not a promise to reproduce Microsoft's software or support Windows Phone applications. The visual and interaction principles are documented in [Design Language](docs/DESIGN-LANGUAGE.md).
+
+## reVPHONENT — Android VM environment
+
+**reVPHONENT** is the planned Android-hosted virtual machine environment for running rePHONENT as an ARM64 guest operating system on Android smartphones. Android remains the host operating system; reVPHONENT runs inside an isolated guest environment.
+
+The goal is to use the smartphone's available compute, memory, display, and input capabilities for development and testing without replacing or flashing the Android host. Access to GPU, audio, sensors, networking, and other devices depends on the selected virtualization backend and Android's permitted interfaces. VM testing does not replace physical-device driver validation.
+
+See [reVPHONENT VM Environment](docs/RE-VPHONENT-VM.md) for the conceptual architecture and validation boundaries.
 
 ## Ecosystem
 
@@ -51,14 +60,15 @@ See [Ecosystem specification](docs/ECOSYSTEM.md) for the current conceptual boun
 
 ## Current status
 
-The repository remains at the documentation and feasibility stage. No smartphone-ready build, supported phone list, working mobile shell, application Store, `.rppnt` installer, SDK, or controller stack is claimed at this time.
+The repository remains at the documentation and feasibility stage. reVPHONENT is a planned environment, not a working VM application. No smartphone-ready build, supported phone list, working mobile shell, application Store, `.rppnt` installer, SDK, or controller stack is claimed at this time.
 
-The first engineering priority remains an ARM64 source and platform audit of LiberNT, followed by a target-device strategy and mobile architecture specification. Ecosystem components are recorded as planned architecture so they can be developed against explicit interfaces later.
+The first engineering priority remains an ARM64 source and platform audit of LiberNT, followed by definition of the reVPHONENT VM architecture and a reproducible guest boot path. Physical target-device integration follows VM validation and requires its own hardware-specific work.
 
 See:
 - [Roadmap](docs/ROADMAP.md)
 - [Architecture overview](docs/ARCHITECTURE.md)
 - [Design Language](docs/DESIGN-LANGUAGE.md)
+- [reVPHONENT VM Environment](docs/RE-VPHONENT-VM.md)
 - [Ecosystem specification](docs/ECOSYSTEM.md)
 - [LiberNT ARM64 feasibility audit](docs/LIBERNT-ARM64-AUDIT.md)
 
