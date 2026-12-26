@@ -11,7 +11,9 @@
 - Touch controller: **rePTC — rePHONENT Touch Controller**
 - Input framework: **rePIF — rePHONENT Input Framework**
 
-The GitHub repository currently remains `yogiags56/LPNT`; this is a hosting identifier, not the product name. The intended repository rename to `rePHONENT` has not yet been applied.
+The GitHub repository is **`yogiags56/rePHONENT`**.
+
+The primary software experience reference is Windows Phone 8.1 Update 2 (GDR2), with Nokia Lumia Denim as the Lumia device-generation reference. This design inspiration does not establish Windows Phone application compatibility.
 
 ## 2. Store
 
@@ -60,7 +62,7 @@ No archive/container encoding or executable ABI is fixed by this document.
 The SDK is the planned developer toolkit for native applications. Its future scope includes:
 
 - application lifecycle and navigation APIs;
-- Metro-inspired native UI controls and layout primitives;
+- native UI controls and layout primitives guided by the rePHONENT design language;
 - resource, localization, accessibility, and theme tooling;
 - application identity and permission declarations;
 - compiler/build integration and ARM64 packaging;
