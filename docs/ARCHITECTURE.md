@@ -107,7 +107,7 @@ rePHONENT targets two separately qualified Release 1.0 editions: VM Edition and 
 
 A feature is not considered supported merely because an API or device abstraction is specified. Engineering records must distinguish specified, implemented, VM tested, and physical tested states. The VM Edition cannot certify native hardware support, and physical-device tests do not certify reVPHONENT host compatibility.
 
-See [FEATURE-COMPATIBILITY-MATRIX.md](FEATURE-COMPATIBILITY-MATRIX.md) for the full feature boundary and release evidence policy.
+See [FEATURE-COMPATIBILITY-MATRIX.md](FEATURE-COMPATIBILITY-MATRIX.md) for the full feature boundary and release evidence policy. The runtime discovery model is specified in [CAPABILITY-REGISTRY.md](CAPABILITY-REGISTRY.md).
 
 ## 9. Open decisions
 
