@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" viewBox="0 0 2172 724" role="img" aria-labelledby="title desc">
   <title id="title">rePHONENT logo</title>
-  <desc id="desc">Cyan rePHONENT wordmark with a square emblem on a black background.</desc>
-  <rect width="2172" height="724" fill="#000000"/>
+  <desc id="desc">Cyan rePHONENT wordmark with a square emblem on a transparent background.</desc>
   <g fill="#00AEEF">
     <!-- Square emblem, preserving the original solid frame and open center. -->
     <path fill-rule="evenodd" d="M96 170H452V514H96ZM176 250V434H368V250Z"/>
