@@ -1,12 +1,25 @@
 # rePHONENT Brand and Naming Guide
 
-**Status:** Initial naming baseline.
+**Status:** Initial naming and design-reference baseline.
 
 ## Product name
 
 Use **rePHONENT** as the product name, preserving this exact capitalization in headings, prose, diagrams, and UI references.
 
 Do not use LiberPhoneNT as the current product name. **LiberNT** remains the name of the upstream operating-system foundation and must not be renamed.
+
+## Design references
+
+The primary software experience reference is **Windows Phone 8.1 Update 2 (GDR2)**. The device-generation and Lumia experience reference is **Nokia Lumia Denim**.
+
+Use these references precisely:
+- Say **Windows Phone 8.1 Update 2 (GDR2)** when describing the target software-era interaction and system experience.
+- Say **Lumia Denim** when describing the Lumia device-generation context and its associated experience.
+- Do not describe rePHONENT as a Windows Phone port, clone, or compatible replacement.
+- Do not use Microsoft or Nokia logos, proprietary assets, or copied interface resources without the necessary rights.
+- rePHONENT's implementation, assets, code, and product identity must remain independently developed.
+
+See [DESIGN-LANGUAGE.md](DESIGN-LANGUAGE.md) for the design principles.
 
 ## Ecosystem names
 
@@ -28,8 +41,8 @@ Do not use LiberPhoneNT as the current product name. **LiberNT** remains the nam
 - Write the package extension exactly as `.rppnt` in lowercase.
 - Expand rePTC and rePIF at first use in technical documents.
 - Clearly label proposed components as planned until implementation and tests exist.
-- Do not imply Microsoft, Valve, or third-party service endorsement or compatibility without evidence.
+- Do not imply Microsoft, Nokia, Valve, or third-party service endorsement or compatibility without evidence.
 
 ## Repository naming
 
-The GitHub repository has been renamed to `yogiags56/rePHONENT`. Use the new repository URL in badges, documentation, clones, and external integrations.
+The GitHub repository is **`yogiags56/rePHONENT`**. Use the current repository URL in badges, documentation, clones, and external integrations.
