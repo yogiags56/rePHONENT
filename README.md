@@ -69,6 +69,7 @@ See:
 - [Architecture overview](docs/ARCHITECTURE.md)
 - [Design Language](docs/DESIGN-LANGUAGE.md)
 - [reVPHONENT VM Environment](docs/RE-VPHONENT-VM.md)
+- [Android Host Feasibility](docs/ANDROID-HOST-FEASIBILITY.md)
 - [Ecosystem specification](docs/ECOSYSTEM.md)
 - [LiberNT ARM64 feasibility audit](docs/LIBERNT-ARM64-AUDIT.md)
 
