@@ -11,7 +11,7 @@
 - Touch controller: **rePTC — rePHONENT Touch Controller**
 - Input framework: **rePIF — rePHONENT Input Framework**
 
-The repository name may remain `LPNT` for GitHub continuity; the product branding in project documentation is rePHONENT.
+The GitHub repository currently remains `yogiags56/LPNT`; this is a hosting identifier, not the product name. The intended repository rename to `rePHONENT` has not yet been applied.
 
 ## 2. Store
 
