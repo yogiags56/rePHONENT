@@ -41,11 +41,15 @@ The development strategy is **VM-first**. rePHONENT is developed and validated a
 
 ### RVM-001A — Android host feasibility and backend selection
 
+**Initial reference device:** iQOO Z9 5G · Snapdragon 7 Gen 3 · 8 GB RAM · Android 16 (user-reported configuration).
+
 - [x] Survey Android AVF, QEMU TCG, and hardware-accelerated KVM/Gunyah/GenieZone paths at documentation/source level.
 - [x] Record the AVF third-party application permission boundary and distinguish Microdroid payload execution from general-purpose custom-OS boot.
 - [x] Establish QEMU TCG as the provisional no-root baseline for the first proof of concept.
-- [ ] Test the backend on a named Android device and record its OS build, SoC, RAM, and ABI.
-- [ ] Verify the actual availability and app-level accessibility of virtualization device nodes and AVF capabilities.
+- [x] Record iQOO Z9 5G as the first reference host and add its known platform specifications.
+- [ ] Record the exact Android 16 build fingerprint, kernel version, storage configuration, and ABI from the device.
+- [ ] Verify the actual availability and app-level accessibility of `/dev/kvm`, `/dev/gunyah`, `/dev/gzvm`, and AVF capabilities; do not assume any are exposed.
+- [ ] Build/run a minimal QEMU TCG ARM64 test guest and capture serial output.
 - [ ] Measure guest boot, CPU, memory, thermal, and battery behavior on the host.
 
 See [Android Host Feasibility](ANDROID-HOST-FEASIBILITY.md) for the source-level assessment and test criteria. The backend choice is provisional until a real-device test passes.
