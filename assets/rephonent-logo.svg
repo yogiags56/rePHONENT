@@ -1,10 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">rePHONENT</title>
-  <desc id="desc">rePHONENT wordmark with a blue Metro-inspired square symbol.</desc>
-  <rect width="1200" height="320" rx="28" fill="#101820"/>
-  <g transform="translate(68 64)">
-    <rect width="192" height="192" rx="12" fill="#087DBB"/>
-    <path d="M52 48h88v22H76v28h58v22H76v28h64v22H52z" fill="#fff"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" viewBox="0 0 2172 724" role="img" aria-labelledby="title desc">
+  <title id="title">rePHONENT logo</title>
+  <desc id="desc">Cyan rePHONENT wordmark with a square emblem on a black background.</desc>
+  <rect width="2172" height="724" fill="#000000"/>
+  <g fill="#00AEEF">
+    <!-- Square emblem, preserving the original solid frame and open center. -->
+    <path fill-rule="evenodd" d="M96 170H452V514H96ZM176 250V434H368V250Z"/>
+    <!-- Editable wordmark text. -->
+    <text x="510" y="439"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="248"
+          font-weight="700"
+          letter-spacing="-8">rePHONENT</text>
   </g>
-  <text x="310" y="205" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="112" font-weight="600" letter-spacing="2">rePHONENT</text>
 </svg>
