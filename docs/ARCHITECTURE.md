@@ -81,16 +81,32 @@ The shell's primary experience reference is **Windows Phone 8.1 Update 2 (GDR2)*
 
 Detailed visual and interaction guidance is maintained in [DESIGN-LANGUAGE.md](DESIGN-LANGUAGE.md).
 
-## 6. DMAF boundary
+## 6. VM-first development and validation
+
+The intended development path uses **reVPHONENT**, an Android-hosted virtual machine environment, to run rePHONENT as an ARM64 guest on an Android smartphone before physical target-device integration.
+
+The host/guest boundary is explicit:
+- Android remains the host operating system and owns the physical device's kernel and hardware drivers.
+- reVPHONENT manages the guest VM and presents virtual hardware to rePHONENT.
+- rePHONENT runs against the virtual machine's exposed devices and guest interfaces.
+- Access to host GPU, audio, sensors, networking, and other peripherals is conditional on backend support and Android permissions/interfaces.
+
+VM testing can validate guest boot, system services, virtual storage, virtual display, input paths, application lifecycle, and repeatable regression scenarios. It cannot prove that rePHONENT has native drivers for a future phone. Physical-device integration remains a separate stage.
+
+See [RE-VPHONENT-VM.md](RE-VPHONENT-VM.md) for the VM environment specification.
+
+## 7. DMAF boundary
 
 DMAF is a future adaptation framework, not a compatibility promise. Its purpose is to let selected desktop application models present mobile-appropriate layouts and interaction patterns.
 
 The framework must define which application APIs it can adapt, which behaviors require application changes, and which desktop behaviors cannot be represented safely or usefully on mobile.
 
-## 7. Open decisions
+## 8. Open decisions
 
 The following decisions remain intentionally unresolved:
-- first target device or development board;
+- first physical target device;
+- Android VM backend and minimum host capabilities;
+- guest firmware and virtual machine machine profile;
 - graphics/compositor implementation strategy;
 - mobile application ABI and package format;
 - service isolation and IPC model;
@@ -101,7 +117,7 @@ The following decisions remain intentionally unresolved:
 
 Decisions should be recorded only after source and hardware feasibility evidence is available.
 
-## 8. Application ecosystem boundary
+## 9. Application ecosystem boundary
 
 The planned application ecosystem is specified separately in [ECOSYSTEM.md](ECOSYSTEM.md). Its principal components are:
 
