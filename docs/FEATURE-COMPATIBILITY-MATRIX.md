@@ -144,6 +144,7 @@ VM Tested and Physical Tested are separate labels. Neither implies the other.
 
 - [Development Roadmap](ROADMAP.md)
 - [Architecture Overview](ARCHITECTURE.md)
+- [Capability Registry Specification](CAPABILITY-REGISTRY.md)
 - [Ecosystem Specification](ECOSYSTEM.md)
 - [reVPHONENT VM Environment](RE-VPHONENT-VM.md)
 - [Android Host Feasibility](ANDROID-HOST-FEASIBILITY.md)
