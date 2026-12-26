@@ -7,6 +7,28 @@
 
 The development strategy is **VM-first**. rePHONENT is developed and validated as an ARM64 guest operating system inside reVPHONENT on Android smartphones before moving to physical target-device integration. VM validation reduces the need for early device flashing, but it does not prove native driver support or eliminate all host-side risk.
 
+## Release model — Dual Release
+
+**Release 1.0 will have two separately qualified editions:**
+
+1. **rePHONENT VM Edition** — a stable guest operating system distributed and supported for explicitly tested reVPHONENT configurations on named Android host devices.
+2. **rePHONENT Physical Device Edition** — a native installation for explicitly supported physical hardware targets, with validated boot, drivers, power management, and mobile hardware integration.
+
+Both editions share the same product direction, core platform, application model, and release identity where technically practical. Their compatibility claims and release gates remain separate. A successful VM Edition release does not automatically qualify the Physical Device Edition, and vice versa.
+
+The editions may reach 1.0 at different times. Each must publish its own supported configuration matrix, known limitations, test evidence, and artifacts. If only one edition meets its release criteria, that edition may ship as 1.0 while the other remains pre-release; the project must not label the unqualified edition as 1.0 merely for synchronized branding.
+
+### Release 1.0 qualification gates
+
+| Area | VM Edition | Physical Device Edition |
+|---|---|---|
+| Boot | Repeatable guest boot on named reVPHONENT/Android configurations | Repeatable native boot on each named target device |
+| Hardware | Virtual devices and documented host interfaces | Native display, touch, storage, connectivity and other claimed hardware |
+| Stability | Guest lifecycle, persistence, recovery and regression tests | Device stability, recovery, suspend/resume and regression tests |
+| Performance | CPU, memory, thermal and battery impact measured on host | Device performance, thermal, battery and charging behavior measured |
+| Compatibility | Exact Android host, backend and VM profile matrix | Exact device model, hardware revision and firmware matrix |
+| Release evidence | Reproducible VM images, configs, logs and test reports | Reproducible device images, recovery instructions and test reports |
+
 ## Phase 0 — Repository and project baseline
 
 - [x] Establish the rePHONENT repository.
@@ -140,6 +162,38 @@ See [Android Host Feasibility](ANDROID-HOST-FEASIBILITY.md) for the source-level
 
 **Exit criteria:** reviewed package, SDK, input, and Store specifications with a reproducible sample package workflow.
 
+## Phase 9 — Release qualification and publication
+
+**Milestone group: REL-001 onward**
+
+### REL-001A — VM Edition Release 1.0
+
+- [ ] Freeze the VM Edition feature set and publish its supported Android host/backend/VM profile matrix.
+- [ ] Complete boot, display, input, storage, networking, lifecycle, persistence, security, and regression testing.
+- [ ] Validate resource use, thermal behavior, battery impact, and crash recovery on every listed host configuration.
+- [ ] Publish reproducible VM images, VM profiles, host application artifacts, logs, known issues, and installation/recovery instructions.
+- [ ] Confirm that all 1.0 claims are backed by tests on named configurations.
+
+**Exit criteria:** VM Edition independently satisfies its 1.0 stability, compatibility, documentation, and artifact requirements.
+
+### REL-001B — Physical Device Edition Release 1.0
+
+- [ ] Freeze the Physical Device Edition feature set for each selected target.
+- [ ] Complete native boot, driver, display, touch, storage, connectivity, power, thermal, suspend/resume, and recovery testing for each supported device.
+- [ ] Complete security and regression reviews and document device-specific limitations.
+- [ ] Publish reproducible device images, checksums, recovery instructions, supported hardware matrix, logs, and test reports.
+- [ ] Confirm that every advertised hardware feature works on the named target device.
+
+**Exit criteria:** Physical Device Edition independently satisfies its 1.0 stability, hardware compatibility, recovery, documentation, and artifact requirements.
+
+### Release coordination
+
+- [ ] Assign separate release status and version tags to VM Edition and Physical Device Edition when their qualification schedules differ.
+- [ ] Keep shared components and edition-specific patches traceable.
+- [ ] Publish a combined release overview that clearly identifies which edition is stable and which remains in development.
+
+**Release policy:** the two editions do not need to ship on the same date. A 1.0 designation applies only to the edition that has passed its own release gate.
+
 ## Tracking rules
 
 Every milestone should have:
@@ -149,3 +203,7 @@ Every milestone should have:
 - known limitations and evidence links.
 
 Progress percentages must be calculated from completed, weighted tasks—not estimated from elapsed time or documentation volume.
+
+Every release artifact and test report must identify its edition:
+- `VM Edition` — include Android host, Android build, VM backend, and guest profile.
+- `Physical Device Edition` — include device model, hardware revision where known, firmware/boot chain, and tested hardware features.
