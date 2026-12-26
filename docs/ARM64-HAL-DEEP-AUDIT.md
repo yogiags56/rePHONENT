@@ -1,4 +1,4 @@
-# ARM64 HAL Deep Audit — `halarm64.c`
+# rePHONENT ARM64 HAL Deep Audit — `halarm64.c`
 
 **Audit type:** Source-level function inventory  
 **Upstream repository:** [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT)  
